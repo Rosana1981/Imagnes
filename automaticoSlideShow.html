@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>slide</title>
+</head>
+<body>
+ <h2 class="w3-center">Slideshow Automatico</h2>
+<div class="w3-content w3-section w3-center" style="max-width:500px">
+<img class="slide" src="2Q.png" style="width:100%">
+<img class="slide" src="9k (1).png" style="width:100%">
+<img class="slide" src="9k.png" style="width:100%">
+<img class="slide" src="images.png" style="width:100%">
+<a href="http://www.freepik.com">Designed by evening_tao / Freepik - Imagem 2</a>
+<br>
+<a href="http://www.freepik.com">Designed by evening_tao / Freepik - Imagem 2</a>
+<br>
+<a href="http://www.freepik.com">Designed by Molostock / Freepik - Imagem 3</a>
+<br>
+<a href="http://www.freepik.com">Designed by evening_tao / Freepik - Imagem 4</a>
+<br>
+</div><br>
+<a href="http://www.freepik.com">Designed by Molostock / Freepik - Imagem 3</a>
+<br>
+<a href="http://www.freepik.com">Designed by evening_tao / Freepik - Imagem 4</a>
+<br>
+</div><script>
+var index = 0;
+carousel();
+function carousel() {
+var i;
+var x = document.getElementsByClassName("slide");
+for (i = 0; i < x.length; i++) {
+x[i].style.display = "none";
+}
+index++;
+if (index > x.length) { index = 1 }
+x[index - 1].style.display = "block";
+setTimeout(carousel, 2000); //Imagem é trocada a cada 2 segundos
+}
+</script>   
+</body>
+</html>
